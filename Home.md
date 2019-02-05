@@ -23,7 +23,9 @@ Welcome to the NasuniConnections wiki!
 ## Home
 ### Filer Pane
 &nbsp;&nbsp;&nbsp;&nbsp;Green Check/Red X - Indicates status of the filer, Online/Offline respectively.
+
 &nbsp;&nbsp;&nbsp;&nbsp;Progress Bar - Indicates the percent capacity used of the filer.
+
 &nbsp;&nbsp;&nbsp;&nbsp;Clicking on a filer in the "Filers" pane will retrieve specific information regarding that filer.
 
 ### Filer Information Tab
